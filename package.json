@@ -1,0 +1,17 @@
+{
+  "name": "plastic-waste-reduction-campaign",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A campaign dashboard for tracking plastic waste reduction actions.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
